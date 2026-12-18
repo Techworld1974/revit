@@ -3,98 +3,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rivet | Universal Micromobility &amp; Local Delivery Platform</title>
+  <title>RIVET | Universal Micromobility Platform</title>
   <style>
-    body {
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+    body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #0b192c 0%, #162b4d 55%, #1d3c6a 100%);
-      color: #f8fafc;
+      background: radial-gradient(circle at top right, #2b1306 0%, #121417 55%, #090a0c 100%);
+      color: #ffffff;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 100vh;
-      text-align: center;
       padding: 24px;
+      text-align: center;
     }
     .card {
-      background: rgba(15, 31, 56, 0.9);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 16px;
-      padding: 48px 40px;
-      max-width: 700px;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      background: rgba(20, 23, 28, 0.92);
+      border: 2px solid #ff5e00;
+      border-radius: 20px;
+      padding: 48px 36px;
+      max-width: 740px;
+      width: 100%;
+      box-shadow: 0 20px 50px rgba(255, 94, 0, 0.22);
     }
     .badge {
       display: inline-block;
-      background: #0284c7;
-      color: #ffffff;
-      padding: 8px 18px;
+      background: rgba(255, 94, 0, 0.16);
+      border: 1px solid #ff5e00;
+      color: #ff8c42;
+      padding: 7px 18px;
       border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      letter-spacing: 0.5px;
-      margin-bottom: 22px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
     }
-    h1 {
-      font-size: 2.7rem;
-      margin: 0 0 14px 0;
-      color: #ffffff;
-      letter-spacing: 0.5px;
+    .logo-wrap {
+      margin: 0 auto 18px auto;
+      max-width: 340px;
     }
     .tagline {
-      font-size: 1.25rem;
-      color: #38bdf8;
-      font-weight: 600;
-      margin-bottom: 22px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #ff6b00;
+      margin-bottom: 18px;
+      letter-spacing: 0.3px;
     }
     .description {
       font-size: 1.08rem;
       line-height: 1.65;
-      color: #cbd5e1;
+      color: #d1d5db;
       margin-bottom: 32px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
     }
-    .features {
+    .grid {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       justify-content: center;
-      margin-bottom: 28px;
+      margin-bottom: 32px;
     }
     .pill {
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      color: #7dd3fc;
-      padding: 8px 16px;
-      border-radius: 8px;
+      background: linear-gradient(135deg, #ff5e00 0%, #e04800 100%);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
       font-size: 0.95rem;
-      font-weight: 500;
+      letter-spacing: 0.4px;
+      box-shadow: 0 4px 14px rgba(255, 94, 0, 0.35);
     }
     .footer {
-      margin-top: 24px;
       padding-top: 20px;
       border-top: 1px solid rgba(255, 255, 255, 0.12);
       font-size: 0.85rem;
-      color: #94a3b8;
+      color: #9ca3af;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="badge">A Pike Technologies Platform</div>
-    <h1>Rivet</h1>
-    <div class="tagline">Universal Micromobility &amp; Community Delivery Network</div>
-    <p class="description">
-      Rivet connects local neighborhoods, independent couriers, and everyday riders through a unified micromobility and same-day local delivery platform built for speed, reliability, and community commerce.
-    </p>
-    <div class="features">
-      <div class="pill">Universal Micromobility</div>
-      <div class="pill">Same-Day Local Delivery</div>
-      <div class="pill">Community-First Logistics</div>
+    <div class="badge">Universal Micromobility Network</div>
+
+    <!-- Custom Bold Orange RIVET Speed-Swoosh Logo -->
+    <div class="logo-wrap">
+      <svg viewBox="0 0 360 95" width="100%" xmlns="http://w3.org" role="img" aria-label="RIVET Speed Swoosh Logo">
+        <defs>
+          <linearGradient id="rivetOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ff8c00" />
+            <stop offset="50%" stop-color="#ff5e00" />
+            <stop offset="100%" stop-color="#ff2a00" />
+          </linearGradient>
+        </defs>
+        <!-- Speed Lines -->
+        <polygon points="10,28 58,28 50,35 4,35" fill="#ff5e00" />
+        <polygon points="2,44 48,44 40,51 0,51" fill="#ff8c00" />
+        <polygon points="14,60 54,60 46,67 8,67" fill="#ff2a00" />
+        <!-- Bold Italic RIVET Wordmark -->
+        <text x="64" y="64" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-style="italic" font-size="58" letter-spacing="3" fill="#ffffff">RIVET</text>
+        <!-- Dynamic Speed Swoosh Underline -->
+        <path d="M 48 76 Q 190 66 348 74 Q 210 86 42 82 Z" fill="url(#rivetOrange)" />
+      </svg>
     </div>
+
+    <div class="tagline">Fast, Open-Interface Ride Access Everywhere</div>
+    <p class="description">
+      RIVET is a consumer-facing universal micromobility platform built to unlock and manage electric scooters, e-bikes, and electric skateboards through one seamless interface.
+    </p>
+
+    <div class="grid">
+      <div class="pill">&#9889; Electric Scooters</div>
+      <div class="pill">&#128690; E-Bikes</div>
+      <div class="pill">&#128761; Electric Skateboards</div>
+    </div>
+
     <div class="footer">
-      &copy; 2026 Rivet &bull; Operated by Pike Technologies LLC &bull; Commercial Rollout Active
+      &copy; 2026 RIVET &bull; revit.us.com &bull; Operated by Pike Technologies LLC
     </div>
   </div>
 </body>
